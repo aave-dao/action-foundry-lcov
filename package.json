@@ -1,5 +1,5 @@
 {
-  "name": "@bgd-labs/action-foundry-lcov",
+  "name": "@aave-dao/action-foundry-lcov",
   "version": "1.0.0",
   "description": "Action to generate a coverage report for foundry projects.",
   "files": [
@@ -28,7 +28,7 @@
     "build": "tsup",
     "test": "vitest"
   },
-  "author": "BGD Labs",
+  "author": "Aave",
   "license": "MIT",
   "devDependencies": {
     "@actions/core": "^1.11.1",
