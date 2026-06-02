@@ -28,7 +28,7 @@
     "build": "tsup",
     "test": "vitest"
   },
-  "author": "Aave Labs",
+  "author": "Aave",
   "license": "MIT",
   "devDependencies": {
     "@actions/core": "^1.11.1",
